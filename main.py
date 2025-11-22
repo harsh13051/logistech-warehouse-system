@@ -93,7 +93,7 @@ def fragile_shipment_demo():
     if can_fit_packages(packages, capacity):
         print("✔ YES — Fragile set can be shipped together.\n")
     else:
-        print("❌ NO — They cannot fit together.\n")
+        print(" NO — They cannot fit together.\n")
 
 def main():
     system = LogiMaster()
@@ -130,14 +130,14 @@ def main():
 
         elif choice == "4":
             if system.conveyor_queue.empty():
-                print("\n❌ No packages in queue!\n")
+                print("\n No packages in queue!\n")
             else:
                 package = system.conveyor_queue.get()
                 assign_package(system, package)
 
         elif choice == "5":
             if system.conveyor_queue.empty():
-                print("\n❌ No packages to load!\n")
+                print("\n No packages to load!\n")
             else:
                 package = system.conveyor_queue.get()
                 load_truck(system, package)
